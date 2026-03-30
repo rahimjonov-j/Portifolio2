@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="JR monogram">
+  <title>JR</title>
+  <rect width="128" height="128" fill="none" />
+  <text
+    x="8"
+    y="106"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-size="98"
+    font-weight="700"
+    fill="#050505"
+  >
+    J
+  </text>
+  <text
+    x="42"
+    y="95"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-size="104"
+    font-weight="700"
+    fill="#050505"
+  >
+    R
+  </text>
+  <path
+    d="M26 77C43 59 57 54 79 56"
+    fill="none"
+    stroke="#ffffff"
+    stroke-linecap="round"
+    stroke-width="6"
+  />
+</svg>
